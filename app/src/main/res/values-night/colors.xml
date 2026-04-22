@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Dark Mode (Black & Brown Theme) -->
+    <color name="primary_purple">#A1887F</color> <!-- Lighter Brown for Dark Mode -->
+    <color name="primary_purple_dark">#121212</color> <!-- Pure Black -->
+    <color name="primary_purple_light">#1E1E1E</color> <!-- Dark Grey -->
+    <color name="accent_gold">#D7CCC8</color> <!-- Pale Brown -->
+    <color name="accent_purple">#8D6E63</color>
+
+    <!-- UI Enhancement Colors (Dark Mode) -->
+    <color name="offer_bg">#2C2C2C</color>
+    <color name="offer_text">#D7CCC8</color>
+    <color name="price_red">#FF8A80</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="screen_bg">#121212</color>
+
+    <!-- Restored for Layout Compatibility -->
+    <color name="cream">#121212</color>
+    <color name="coffee_light">#3E2723</color>
+    <color name="coffee_dark">#D7CCC8</color>
+    <color name="coffee_brown">#D7CCC8</color>
+    <color name="coffee_medium">#5D4037</color>
+    <color name="gray_dark">#E0E0E0</color>
+    <color name="gray_light">#333333</color>
+
+    <!-- Theme Selection Colors -->
+    <color name="theme1_primary">#D7CCC8</color>
+    <color name="theme2_primary">#81C784</color>
+    <color name="theme3_primary">#A1887F</color>
+    <color name="theme4_primary">#FFB74D</color>
+    <color name="theme5_primary">#64B5F6</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color> <!-- Keep white as white if used for text/icons on dark -->
+    <color name="black">#000000</color>
+    <color name="text_black">#F5F5F5</color> <!-- Off-white text for dark mode -->
+    <color name="text_gray">#BDBDBD</color>
+    <color name="bg_light">#121212</color>
+    <color name="gray_divider">#333333</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#CF6679</color>
+    <color name="success_green">#81C784</color>
+</resources>

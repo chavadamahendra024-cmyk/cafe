@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:title="System &amp; Profile"
+            android:icon="@android:drawable/ic_menu_info_details" />
+        <item
+            android:id="@+id/nav_manage_offers"
+            android:title="Manage Offers"
+            android:icon="@android:drawable/ic_menu_gallery" />
+        <item
+            android:id="@+id/nav_add_item"
+            android:title="Add New Item" />
+        <item
+            android:id="@+id/nav_manage_items"
+            android:title="Manage All Items" />
+        <item
+            android:id="@+id/nav_manage_orders"
+            android:title="Manage Orders" />
+        <item
+            android:id="@+id/nav_manage_refunds"
+            android:title="Refund Requests"
+            android:icon="@android:drawable/ic_menu_revert" />
+        <item
+            android:id="@+id/nav_store_settings"
+            android:title="UPI &amp; Contact Settings" />
+    </group>
+    <item android:title="System">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

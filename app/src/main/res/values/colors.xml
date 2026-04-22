@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Modern White & Brown Theme -->
+    <color name="primary_purple">#6D4C41</color> <!-- Main Brown -->
+    <color name="primary_purple_dark">#4E342E</color> <!-- Dark Brown -->
+    <color name="primary_purple_light">#EFEBE9</color> <!-- Light Cream/Brown -->
+    <color name="accent_gold">#8D6E63</color> <!-- Accent Brown -->
+    <color name="accent_purple">#A1887F</color> <!-- Muted Brown -->
+
+    <!-- UI Enhancement Colors -->
+    <color name="offer_bg">#F5F5F5</color>
+    <color name="offer_text">#3E2723</color>
+    <color name="price_red">#D32F2F</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="screen_bg">#F8F9FA</color>
+
+    <!-- Restored for Layout Compatibility -->
+    <color name="cream">#FFFDF5</color>
+    <color name="coffee_light">#EFEBE9</color>
+    <color name="coffee_dark">#3E2723</color>
+    <color name="coffee_brown">#3E2723</color>
+    <color name="coffee_medium">#6D4C41</color>
+    <color name="gray_dark">#424242</color>
+    <color name="gray_light">#F5F5F5</color>
+
+    <!-- Theme Selection Colors (Required by activity_admin_theme.xml) -->
+    <color name="theme1_primary">#4E342E</color>
+    <color name="theme2_primary">#2E7D32</color>
+    <color name="theme3_primary">#6D4C41</color>
+    <color name="theme4_primary">#E65100</color>
+    <color name="theme5_primary">#1565C0</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_black">#212121</color>
+    <color name="text_gray">#757575</color>
+    <color name="bg_light">#F5F5F5</color>
+    <color name="gray_divider">#EEEEEE</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#388E3C</color>
+</resources>

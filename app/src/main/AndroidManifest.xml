@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CafeApp">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="YOUR_GOOGLE_MAPS_API_KEY" />
+
+        <service
+            android:name=".utils.LocationService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <activity
+            android:name=".auth.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".auth.OnboardingActivity" />
+        <activity android:name=".auth.LoginChoiceActivity" />
+        <activity android:name=".auth.UserLoginActivity" />
+        <activity android:name=".auth.AdminLoginActivity" />
+        <activity android:name=".auth.UserSignupActivity" />
+
+        <activity android:name=".user.home.UserHomeActivity" />
+        <activity android:name=".user.cart.CartActivity" />
+        <activity android:name=".user.details.ItemDetailActivity" />
+        <activity android:name=".user.checkout.CheckoutActivity" />
+        <activity android:name=".user.checkout.SelectLocationActivity" />
+        <activity android:name=".user.profile.ProfileActivity" />
+        <activity android:name=".user.bill.BillActivity" />
+        <activity android:name=".user.home.OrderTrackingActivity" />
+        <activity android:name=".user.home.UserOrdersActivity" />
+
+        <activity android:name=".admin.AdminDashboardActivity" />
+        <activity android:name=".admin.AddItemActivity" />
+        <activity android:name=".admin.AllItemsActivity" />
+        <activity android:name=".admin.ManageOrdersActivity" />
+        <activity android:name=".admin.OrderDetailActivity" />
+        <activity android:name=".admin.AdminThemeActivity" />
+        <activity android:name=".admin.AdminStoreSettingsActivity" />
+        <activity android:name=".admin.AdminProfileActivity" />
+        <activity android:name=".admin.ManageOffersActivity" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

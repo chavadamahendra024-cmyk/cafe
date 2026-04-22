@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+    <item
+        android:id="@+id/action_cart"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="View Cart"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_orders"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="My Orders"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile"
+        app:showAsAction="ifRoom" />
+</menu>

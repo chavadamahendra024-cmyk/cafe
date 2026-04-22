@@ -1,0 +1,665 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:2:1-36:12
+MERGED from [androidx.databinding:viewbinding:9.0.0] D:\caches\9.1.0\transforms\77d2dd2327dc5eaa2f614f40562fbafe\workspace\transformed\viewbinding-9.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] D:\caches\9.1.0\transforms\7565fd3479d6c8c7dc033407db96ddd6\workspace\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:15:1-41:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] D:\caches\9.1.0\transforms\5d74a1028e40cc11d9490313be624050\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] D:\caches\9.1.0\transforms\57c7569fda5f15a209caabf62eefbeeb\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] D:\caches\9.1.0\transforms\3fc27634c8342efa19a33069b23218d7\workspace\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] D:\caches\9.1.0\transforms\9c90a8f4d63e77e2ec4447873fa9665e\workspace\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] D:\caches\9.1.0\transforms\a69ad676cfaeed8689558d620b2960c2\workspace\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] D:\caches\9.1.0\transforms\6fabd13bacc7fae899e6b61ec0c8fb86\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\caches\9.1.0\transforms\54655120e22462b1ce78cebccf7d58de\workspace\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] D:\caches\9.1.0\transforms\f078f497571d669cfb2569582f79e48f\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] D:\caches\9.1.0\transforms\4a4675367ebf76ca32bc214a4f6f25b5\workspace\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:17:1-44:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] D:\caches\9.1.0\transforms\d7ffb96fe8899d6b1e52bdf2ccafd55e\workspace\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] D:\caches\9.1.0\transforms\530e871df64e17937abd9936dbc824e6\workspace\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] D:\caches\9.1.0\transforms\18314153ade7edf7f6bc4b9827a03e62\workspace\transformed\play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] D:\caches\9.1.0\transforms\b714df965db22d78346ae333cd8893ca\workspace\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] D:\caches\9.1.0\transforms\8a8532a90b3882f9c3b61a3fc4868af4\workspace\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] D:\caches\9.1.0\transforms\c8b589daea69197da3a8a6a696d43ebf\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] D:\caches\9.1.0\transforms\7fcc1149943bac242d3abfab38820569\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] D:\caches\9.1.0\transforms\19821f9554286ea2dc2d280755edd7dc\workspace\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] D:\caches\9.1.0\transforms\11bde06cda9b50d7f9f41d5da62c2552\workspace\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] D:\caches\9.1.0\transforms\22a8f80a5dcf32fdc7a2bb511e71fe0e\workspace\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] D:\caches\9.1.0\transforms\f0d4af3894e8d86acee68da4ea1806f7\workspace\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] D:\caches\9.1.0\transforms\1c31d4373bc2dfa744c716de5a2d7e7d\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] D:\caches\9.1.0\transforms\9b07bde1931d57db0d202eccdf497129\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] D:\caches\9.1.0\transforms\b971126b6795b852e973018451723e4d\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\caches\9.1.0\transforms\f7c1b0d0f476f67ada92d7bb0d8a31ce\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] D:\caches\9.1.0\transforms\894d793a90132e6280de5e6d10a94280\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] D:\caches\9.1.0\transforms\5b2675e4956b6d3ac3282f90f1942b76\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] D:\caches\9.1.0\transforms\8f1b8845d108226d368390d7374eb4a5\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] D:\caches\9.1.0\transforms\efc623fa3fb4212045883795d827e179\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] D:\caches\9.1.0\transforms\300db9bbc25f1e6fa92626c85873d8b6\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] D:\caches\9.1.0\transforms\5c911e93cdce13062b9cecaa7ffd3650\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] D:\caches\9.1.0\transforms\27eba510cdb91fe4e2b0c47c285ee456\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] D:\caches\9.1.0\transforms\72b8171cc312fcf5a16243ac50604924\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] D:\caches\9.1.0\transforms\509e68334567db982420ee60c599a4c9\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] D:\caches\9.1.0\transforms\ab4d95ef9d4ef3b3bfaa453361bafbf2\workspace\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\caches\9.1.0\transforms\7be64492b8e969b8471c693d3bcd839f\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\caches\9.1.0\transforms\c4fad71671fcd46c955019bbda88c189\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\caches\9.1.0\transforms\a62f8b5e63ed8021abcfea6cd6025b32\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] D:\caches\9.1.0\transforms\044e080af3efaa0ecc804d215825082f\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] D:\caches\9.1.0\transforms\2f07246499b7ba835b157f80347d6a29\workspace\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] D:\caches\9.1.0\transforms\406ac006d026d68c81616c16f5a5f6c0\workspace\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.12.0] D:\caches\9.1.0\transforms\f48d982ffe2e8b09f2e6fab7139b66de\workspace\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\caches\9.1.0\transforms\8564b0e1d833964a8233e5fc473f69c0\workspace\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] D:\caches\9.1.0\transforms\38fc4d13941f7958593edae1f825b97c\workspace\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] D:\caches\9.1.0\transforms\94b8317dddafe1b99f92c34ed8ee4637\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] D:\caches\9.1.0\transforms\fb49c29d2957157e7fbb75d255a452b6\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] D:\caches\9.1.0\transforms\3fe2b59d6bd7276c53fceef366ae0f42\workspace\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\caches\9.1.0\transforms\8cc7ffe4bd6e09a7c91da911f2765fdd\workspace\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] D:\caches\9.1.0\transforms\50688b2e9ed680ad082e372b9ee7e38d\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\caches\9.1.0\transforms\8958bb530b47d54bd7a43a02864a3513\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\caches\9.1.0\transforms\25e7196b0314f607f49d9ded2306ea15\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] D:\caches\9.1.0\transforms\5d227217bcd64caea582bc6fc554a36d\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] D:\caches\9.1.0\transforms\d40b715add4615a9f2a3ace8659a609f\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\caches\9.1.0\transforms\4f1dc4bd7aa0cdbbeb58472f897fdf0d\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] D:\caches\9.1.0\transforms\90054eaa2feffbfe2f3c12661f544d24\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] D:\caches\9.1.0\transforms\a77a9d6f145f4002424a16623db78e33\workspace\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.62.2] D:\caches\9.1.0\transforms\7a1c065644cce4e4c38a5d8b1248e5db\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] D:\caches\9.1.0\transforms\1be5f184100445797467291cf3aefcf2\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:6:5-81
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:6:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:7:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_LOCATION
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:8:5-86
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:8:22-83
+application
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:10:5-34:19
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:10:5-34:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] D:\caches\9.1.0\transforms\7565fd3479d6c8c7dc033407db96ddd6\workspace\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] D:\caches\9.1.0\transforms\7565fd3479d6c8c7dc033407db96ddd6\workspace\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.material:material:1.11.0] D:\caches\9.1.0\transforms\a69ad676cfaeed8689558d620b2960c2\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] D:\caches\9.1.0\transforms\a69ad676cfaeed8689558d620b2960c2\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] D:\caches\9.1.0\transforms\6fabd13bacc7fae899e6b61ec0c8fb86\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] D:\caches\9.1.0\transforms\6fabd13bacc7fae899e6b61ec0c8fb86\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] D:\caches\9.1.0\transforms\18314153ade7edf7f6bc4b9827a03e62\workspace\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] D:\caches\9.1.0\transforms\18314153ade7edf7f6bc4b9827a03e62\workspace\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] D:\caches\9.1.0\transforms\c8b589daea69197da3a8a6a696d43ebf\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] D:\caches\9.1.0\transforms\c8b589daea69197da3a8a6a696d43ebf\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] D:\caches\9.1.0\transforms\19821f9554286ea2dc2d280755edd7dc\workspace\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] D:\caches\9.1.0\transforms\19821f9554286ea2dc2d280755edd7dc\workspace\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.play:integrity:1.3.0] D:\caches\9.1.0\transforms\22a8f80a5dcf32fdc7a2bb511e71fe0e\workspace\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] D:\caches\9.1.0\transforms\22a8f80a5dcf32fdc7a2bb511e71fe0e\workspace\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] D:\caches\9.1.0\transforms\5c911e93cdce13062b9cecaa7ffd3650\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] D:\caches\9.1.0\transforms\5c911e93cdce13062b9cecaa7ffd3650\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\caches\9.1.0\transforms\25e7196b0314f607f49d9ded2306ea15\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\caches\9.1.0\transforms\25e7196b0314f607f49d9ded2306ea15\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:15:9-35
+	android:label
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:13:9-38
+	android:roundIcon
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:14:9-54
+	android:icon
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:12:9-43
+	android:allowBackup
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:16:9-45
+meta-data#com.google.android.geo.API_KEY
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:18:9-20:56
+	android:value
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:20:13-53
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:19:13-58
+activity#com.example.cafeapp.partner.auth.PartnerLoginActivity
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:22:9-29:20
+	android:exported
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:24:13-36
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:23:13-54
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:27:27-74
+activity#com.example.cafeapp.partner.PartnerDashboardActivity
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:31:9-62
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:31:19-59
+activity#com.example.cafeapp.partner.DeliveryTrackingActivity
+ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:32:9-62
+	android:name
+		ADDED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml:32:19-59
+uses-sdk
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:9.0.0] D:\caches\9.1.0\transforms\77d2dd2327dc5eaa2f614f40562fbafe\workspace\transformed\viewbinding-9.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:9.0.0] D:\caches\9.1.0\transforms\77d2dd2327dc5eaa2f614f40562fbafe\workspace\transformed\viewbinding-9.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] D:\caches\9.1.0\transforms\7565fd3479d6c8c7dc033407db96ddd6\workspace\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] D:\caches\9.1.0\transforms\7565fd3479d6c8c7dc033407db96ddd6\workspace\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] D:\caches\9.1.0\transforms\5d74a1028e40cc11d9490313be624050\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] D:\caches\9.1.0\transforms\5d74a1028e40cc11d9490313be624050\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] D:\caches\9.1.0\transforms\57c7569fda5f15a209caabf62eefbeeb\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] D:\caches\9.1.0\transforms\57c7569fda5f15a209caabf62eefbeeb\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] D:\caches\9.1.0\transforms\3fc27634c8342efa19a33069b23218d7\workspace\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] D:\caches\9.1.0\transforms\3fc27634c8342efa19a33069b23218d7\workspace\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] D:\caches\9.1.0\transforms\9c90a8f4d63e77e2ec4447873fa9665e\workspace\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] D:\caches\9.1.0\transforms\9c90a8f4d63e77e2ec4447873fa9665e\workspace\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] D:\caches\9.1.0\transforms\a69ad676cfaeed8689558d620b2960c2\workspace\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] D:\caches\9.1.0\transforms\a69ad676cfaeed8689558d620b2960c2\workspace\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] D:\caches\9.1.0\transforms\6fabd13bacc7fae899e6b61ec0c8fb86\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] D:\caches\9.1.0\transforms\6fabd13bacc7fae899e6b61ec0c8fb86\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\caches\9.1.0\transforms\54655120e22462b1ce78cebccf7d58de\workspace\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\caches\9.1.0\transforms\54655120e22462b1ce78cebccf7d58de\workspace\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] D:\caches\9.1.0\transforms\f078f497571d669cfb2569582f79e48f\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] D:\caches\9.1.0\transforms\f078f497571d669cfb2569582f79e48f\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] D:\caches\9.1.0\transforms\4a4675367ebf76ca32bc214a4f6f25b5\workspace\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] D:\caches\9.1.0\transforms\4a4675367ebf76ca32bc214a4f6f25b5\workspace\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] D:\caches\9.1.0\transforms\d7ffb96fe8899d6b1e52bdf2ccafd55e\workspace\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] D:\caches\9.1.0\transforms\d7ffb96fe8899d6b1e52bdf2ccafd55e\workspace\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] D:\caches\9.1.0\transforms\530e871df64e17937abd9936dbc824e6\workspace\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] D:\caches\9.1.0\transforms\530e871df64e17937abd9936dbc824e6\workspace\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] D:\caches\9.1.0\transforms\18314153ade7edf7f6bc4b9827a03e62\workspace\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] D:\caches\9.1.0\transforms\18314153ade7edf7f6bc4b9827a03e62\workspace\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] D:\caches\9.1.0\transforms\b714df965db22d78346ae333cd8893ca\workspace\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] D:\caches\9.1.0\transforms\b714df965db22d78346ae333cd8893ca\workspace\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] D:\caches\9.1.0\transforms\8a8532a90b3882f9c3b61a3fc4868af4\workspace\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] D:\caches\9.1.0\transforms\8a8532a90b3882f9c3b61a3fc4868af4\workspace\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] D:\caches\9.1.0\transforms\c8b589daea69197da3a8a6a696d43ebf\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] D:\caches\9.1.0\transforms\c8b589daea69197da3a8a6a696d43ebf\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] D:\caches\9.1.0\transforms\7fcc1149943bac242d3abfab38820569\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] D:\caches\9.1.0\transforms\7fcc1149943bac242d3abfab38820569\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] D:\caches\9.1.0\transforms\19821f9554286ea2dc2d280755edd7dc\workspace\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] D:\caches\9.1.0\transforms\19821f9554286ea2dc2d280755edd7dc\workspace\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] D:\caches\9.1.0\transforms\11bde06cda9b50d7f9f41d5da62c2552\workspace\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] D:\caches\9.1.0\transforms\11bde06cda9b50d7f9f41d5da62c2552\workspace\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] D:\caches\9.1.0\transforms\22a8f80a5dcf32fdc7a2bb511e71fe0e\workspace\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] D:\caches\9.1.0\transforms\22a8f80a5dcf32fdc7a2bb511e71fe0e\workspace\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [androidx.activity:activity:1.8.0] D:\caches\9.1.0\transforms\f0d4af3894e8d86acee68da4ea1806f7\workspace\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] D:\caches\9.1.0\transforms\f0d4af3894e8d86acee68da4ea1806f7\workspace\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] D:\caches\9.1.0\transforms\1c31d4373bc2dfa744c716de5a2d7e7d\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] D:\caches\9.1.0\transforms\1c31d4373bc2dfa744c716de5a2d7e7d\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] D:\caches\9.1.0\transforms\9b07bde1931d57db0d202eccdf497129\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] D:\caches\9.1.0\transforms\9b07bde1931d57db0d202eccdf497129\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] D:\caches\9.1.0\transforms\b971126b6795b852e973018451723e4d\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] D:\caches\9.1.0\transforms\b971126b6795b852e973018451723e4d\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\caches\9.1.0\transforms\f7c1b0d0f476f67ada92d7bb0d8a31ce\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\caches\9.1.0\transforms\f7c1b0d0f476f67ada92d7bb0d8a31ce\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] D:\caches\9.1.0\transforms\894d793a90132e6280de5e6d10a94280\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] D:\caches\9.1.0\transforms\894d793a90132e6280de5e6d10a94280\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] D:\caches\9.1.0\transforms\5b2675e4956b6d3ac3282f90f1942b76\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] D:\caches\9.1.0\transforms\5b2675e4956b6d3ac3282f90f1942b76\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] D:\caches\9.1.0\transforms\8f1b8845d108226d368390d7374eb4a5\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] D:\caches\9.1.0\transforms\8f1b8845d108226d368390d7374eb4a5\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] D:\caches\9.1.0\transforms\efc623fa3fb4212045883795d827e179\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] D:\caches\9.1.0\transforms\efc623fa3fb4212045883795d827e179\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] D:\caches\9.1.0\transforms\300db9bbc25f1e6fa92626c85873d8b6\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] D:\caches\9.1.0\transforms\300db9bbc25f1e6fa92626c85873d8b6\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] D:\caches\9.1.0\transforms\5c911e93cdce13062b9cecaa7ffd3650\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] D:\caches\9.1.0\transforms\5c911e93cdce13062b9cecaa7ffd3650\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] D:\caches\9.1.0\transforms\27eba510cdb91fe4e2b0c47c285ee456\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] D:\caches\9.1.0\transforms\27eba510cdb91fe4e2b0c47c285ee456\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] D:\caches\9.1.0\transforms\72b8171cc312fcf5a16243ac50604924\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] D:\caches\9.1.0\transforms\72b8171cc312fcf5a16243ac50604924\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] D:\caches\9.1.0\transforms\509e68334567db982420ee60c599a4c9\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] D:\caches\9.1.0\transforms\509e68334567db982420ee60c599a4c9\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] D:\caches\9.1.0\transforms\ab4d95ef9d4ef3b3bfaa453361bafbf2\workspace\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] D:\caches\9.1.0\transforms\ab4d95ef9d4ef3b3bfaa453361bafbf2\workspace\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\caches\9.1.0\transforms\7be64492b8e969b8471c693d3bcd839f\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\caches\9.1.0\transforms\7be64492b8e969b8471c693d3bcd839f\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\caches\9.1.0\transforms\c4fad71671fcd46c955019bbda88c189\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\caches\9.1.0\transforms\c4fad71671fcd46c955019bbda88c189\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\caches\9.1.0\transforms\a62f8b5e63ed8021abcfea6cd6025b32\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\caches\9.1.0\transforms\a62f8b5e63ed8021abcfea6cd6025b32\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] D:\caches\9.1.0\transforms\044e080af3efaa0ecc804d215825082f\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] D:\caches\9.1.0\transforms\044e080af3efaa0ecc804d215825082f\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] D:\caches\9.1.0\transforms\2f07246499b7ba835b157f80347d6a29\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] D:\caches\9.1.0\transforms\2f07246499b7ba835b157f80347d6a29\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] D:\caches\9.1.0\transforms\406ac006d026d68c81616c16f5a5f6c0\workspace\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] D:\caches\9.1.0\transforms\406ac006d026d68c81616c16f5a5f6c0\workspace\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] D:\caches\9.1.0\transforms\f48d982ffe2e8b09f2e6fab7139b66de\workspace\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] D:\caches\9.1.0\transforms\f48d982ffe2e8b09f2e6fab7139b66de\workspace\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\caches\9.1.0\transforms\8564b0e1d833964a8233e5fc473f69c0\workspace\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\caches\9.1.0\transforms\8564b0e1d833964a8233e5fc473f69c0\workspace\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] D:\caches\9.1.0\transforms\38fc4d13941f7958593edae1f825b97c\workspace\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] D:\caches\9.1.0\transforms\38fc4d13941f7958593edae1f825b97c\workspace\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] D:\caches\9.1.0\transforms\94b8317dddafe1b99f92c34ed8ee4637\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] D:\caches\9.1.0\transforms\94b8317dddafe1b99f92c34ed8ee4637\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] D:\caches\9.1.0\transforms\fb49c29d2957157e7fbb75d255a452b6\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] D:\caches\9.1.0\transforms\fb49c29d2957157e7fbb75d255a452b6\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] D:\caches\9.1.0\transforms\3fe2b59d6bd7276c53fceef366ae0f42\workspace\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] D:\caches\9.1.0\transforms\3fe2b59d6bd7276c53fceef366ae0f42\workspace\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\caches\9.1.0\transforms\8cc7ffe4bd6e09a7c91da911f2765fdd\workspace\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\caches\9.1.0\transforms\8cc7ffe4bd6e09a7c91da911f2765fdd\workspace\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\caches\9.1.0\transforms\50688b2e9ed680ad082e372b9ee7e38d\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\caches\9.1.0\transforms\50688b2e9ed680ad082e372b9ee7e38d\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\caches\9.1.0\transforms\8958bb530b47d54bd7a43a02864a3513\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\caches\9.1.0\transforms\8958bb530b47d54bd7a43a02864a3513\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\caches\9.1.0\transforms\25e7196b0314f607f49d9ded2306ea15\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\caches\9.1.0\transforms\25e7196b0314f607f49d9ded2306ea15\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] D:\caches\9.1.0\transforms\5d227217bcd64caea582bc6fc554a36d\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] D:\caches\9.1.0\transforms\5d227217bcd64caea582bc6fc554a36d\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] D:\caches\9.1.0\transforms\d40b715add4615a9f2a3ace8659a609f\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] D:\caches\9.1.0\transforms\d40b715add4615a9f2a3ace8659a609f\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\caches\9.1.0\transforms\4f1dc4bd7aa0cdbbeb58472f897fdf0d\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\caches\9.1.0\transforms\4f1dc4bd7aa0cdbbeb58472f897fdf0d\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] D:\caches\9.1.0\transforms\90054eaa2feffbfe2f3c12661f544d24\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] D:\caches\9.1.0\transforms\90054eaa2feffbfe2f3c12661f544d24\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] D:\caches\9.1.0\transforms\a77a9d6f145f4002424a16623db78e33\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] D:\caches\9.1.0\transforms\a77a9d6f145f4002424a16623db78e33\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] D:\caches\9.1.0\transforms\7a1c065644cce4e4c38a5d8b1248e5db\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] D:\caches\9.1.0\transforms\7a1c065644cce4e4c38a5d8b1248e5db\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] D:\caches\9.1.0\transforms\1be5f184100445797467291cf3aefcf2\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] D:\caches\9.1.0\transforms\1be5f184100445797467291cf3aefcf2\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\cafeapp\delivery_partner_app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] D:\caches\9.1.0\transforms\7a1c065644cce4e4c38a5d8b1248e5db\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] D:\caches\9.1.0\transforms\7a1c065644cce4e4c38a5d8b1248e5db\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] D:\caches\9.1.0\transforms\d024ca8bab097f4c4dc0f95588bd9739\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.1.0] D:\caches\9.1.0\transforms\3b6c5e889e36fca5e89e330355100466\workspace\transformed\firebase-firestore-26.1.0\AndroidManifest.xml:21:17-111
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] D:\caches\9.1.0\transforms\32a6abc90df9f2e81eb139478e36a01d\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\caches\9.1.0\transforms\d3eb61482d2063b501b0ac37ceb35cc4\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] D:\caches\9.1.0\transforms\444710fdd50566decc074789c5c8eca1\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] D:\caches\9.1.0\transforms\06aab83a600955cad0c1c59d2d327798\workspace\transformed\play-services-maps-19.0.0\AndroidManifest.xml:40:13-50
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\caches\9.1.0\transforms\719d8b2ce88caa85280f53db4a1fc3d2\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] D:\caches\9.1.0\transforms\19181fc28ba88b40c7efcda6ebd467e5\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] D:\caches\9.1.0\transforms\dc5e6dce4b2f2727d9080f4eac6ae435\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:19-85
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] D:\caches\9.1.0\transforms\df512817fc11dba2b1798183369496fc\workspace\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] D:\caches\9.1.0\transforms\7790f7cad36e1bb9022c011ac2cf499a\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] D:\caches\9.1.0\transforms\c797bfdc2752efbce3e077806b316bc8\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.cafeapp.partner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.cafeapp.partner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\caches\9.1.0\transforms\3fcc2a1cb7e928bc9f39ea8a02743cc4\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\caches\9.1.0\transforms\02f7255eaa2f85fa7d3ae0924db959f2\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] D:\caches\9.1.0\transforms\47f0ba26f6a11f800a601ab702450478\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "920714236390",
+    "project_id": "cafe-app-24557",
+    "storage_bucket": "cafe-app-24557.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920714236390:android:dd87a74a57602e73090627",
+        "android_client_info": {
+          "package_name": "com.example.cafeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbfXfcsxwlSeiMXsssPh-7mCtBPj-zoLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920714236390:android:different_id_for_partner",
+        "android_client_info": {
+          "package_name": "com.example.cafeapp.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbfXfcsxwlSeiMXsssPh-7mCtBPj-zoLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

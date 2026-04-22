@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Circle Background -->
+    <path
+        android:fillColor="@color/coffee_dark"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+    <!-- Outer Ring -->
+    <path
+        android:strokeColor="@color/coffee_light"
+        android:strokeWidth="2"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0" />
+    <!-- Cup Body -->
+    <path
+        android:fillColor="@color/coffee_light"
+        android:pathData="M70,100 Q70,140 100,140 Q130,140 130,100 L70,100" />
+    <!-- Saucer -->
+    <path
+        android:strokeColor="@color/coffee_light"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M65,145 Q100,160 135,145" />
+    <!-- Swirls / Steam -->
+    <path
+        android:fillColor="@color/coffee_light"
+        android:pathData="M100,95 Q115,85 100,70 Q85,55 100,45 Q115,55 100,70" />
+    <path
+        android:fillColor="@color/coffee_light"
+        android:pathData="M85,95 Q70,80 85,65 Q100,50 85,35" />
+    <path
+        android:fillColor="@color/coffee_light"
+        android:pathData="M115,95 Q130,80 115,65 Q100,50 115,35" />
+</vector>

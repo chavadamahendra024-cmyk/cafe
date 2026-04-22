@@ -1,0 +1,2 @@
+E:\cafeapp\delivery_partner_app\src\main\java\com\example\cafeapp\partner\auth\PartnerSignupActivity.kt
+E:\cafeapp\delivery_partner_app\src\main\java\com\example\cafeapp\partner\auth\PartnerLoginActivity.kt

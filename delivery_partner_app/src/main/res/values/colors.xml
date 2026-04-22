@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="coffee_dark">#230C02</color>
+    <color name="coffee_brown">#6F4E37</color>
+    <color name="coffee_medium">#EEDCC8</color>
+    <color name="coffee_light">#FFF5E9</color>
+</resources>
